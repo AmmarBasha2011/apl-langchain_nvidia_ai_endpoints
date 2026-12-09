@@ -1,20 +1,20 @@
 {
-  "name": "langchain_nvidia_ai_endpoints",
-  "package": "langchain-nvidia-ai-endpoints",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_nvidia_ai_endpoints — مكتبة langchain_nvidia_ai_endpoints للغة APL للغة APL",
-  "description": "مكتبة langchain_nvidia_ai_endpoints للغة APL. كلمات عربية للغة APL تلف حزمة langchain_nvidia_ai_endpoints.",
-  "entry": "langchain_nvidia_ai_endpoints_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-nvidia-ai-endpoints"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_nvidia_ai_endpoints"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_nvidia_ai_endpoints"
+ "name": "langchain_nvidia_ai_endpoints",
+ "package": "langchain-nvidia-ai-endpoints",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_nvidia_ai_endpoints للغة APL",
+ "description": "مكتبة langchain_nvidia_ai_endpoints للغة APL. كلمات عربية للغة APL تلف حزمة langchain_nvidia_ai_endpoints.",
+ "entry": "langchain_nvidia_ai_endpoints_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-nvidia-ai-endpoints"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_nvidia_ai_endpoints"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_nvidia_ai_endpoints"
 }
